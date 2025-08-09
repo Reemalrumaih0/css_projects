@@ -1,0 +1,142 @@
+
+body {
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #3B355A;
+  background-color: #f9f8ff;
+  margin: 0px
+}
+
+
+header  {
+  background-color: rgb(171, 153, 214);
+  text-align: center;
+  padding-top: 5px;
+  padding-bottom: 30px;
+}
+
+.s1 , .s2  , .s4{
+  padding-bottom: 50px;
+  font-size: 15px;
+  padding-right: 70px;
+}
+
+.s1 h2{
+  border-right: 5px solid #3B355A;
+  padding-right: 5px;
+  margin-top: 70px;
+}
+
+.s2 h2{
+  border-right: 5px solid #3B355A;
+  padding-right: 5px;
+}
+
+.s4 h2{
+  border-right: 5px solid #3B355A;
+  padding-right: 5px;
+}
+
+.s1 ul{
+  font-size: 18px;
+}
+
+.s3 p{
+  font-size: 18px;
+}
+
+.s2 ul{
+  font-size: 18px;
+}
+
+footer{
+  background-color: rgb(171, 153, 214);
+  text-align: center;
+  padding-top: 1px;
+  padding-bottom: 1px;
+  color: #3B355A;
+}
+
+/* nav a{
+  text-decoration: none;
+  border-radius: 20px;
+  background-color: rgb(52, 65, 109);
+  color: #f4f4f4;
+  padding: 10px;
+  font-family:sans-serif;
+  font-size: 13px;
+}
+
+nav a:hover{
+  background-color: hwb(0 100% 0%);
+  color: rgb(41, 41, 41);
+  font-family:sans-serif;
+}
+
+main{
+  padding: 30px;
+  margin: 5px;
+  margin-top: 20px;
+}
+
+.no1 h2{
+  font-size: 30px;
+  text-decoration:underline;
+  color: rgb(52, 65, 109);
+}
+
+
+.no2 h2{
+  font-size: 30px;
+  text-decoration:underline;
+  color: rgb(52, 65, 109);
+}
+
+
+
+.no3 h2{
+  font-size: 30px;
+  text-decoration:underline;
+  color: rgb(52, 65, 109);
+}
+
+
+.no1 , .no2 , .no3 {
+  font-size: 20px;
+  margin-bottom: 70px;
+}
+
+.article1 p , .article2 p{
+  background-color: rgb(182, 67, 67);
+  color: white;
+  text-align: center;
+  margin-left: 500px;
+  margin-right: 0px;
+  border-style: groove;
+  border-color: rgb(126, 126, 126);
+
+}
+
+
+.no3 ul a{
+ text-decoration: none;
+ background-color: rgb(255, 255, 255);
+ color: rgb(58, 58, 58);
+ border-style: groove;
+ padding: 8px;
+ border-radius: 30px;
+}
+
+.no3 ul a:hover{
+  background-color: rgb(52, 65, 109);
+  color: rgb(255, 255, 255);
+
+}
+
+footer{
+  font-size: 15px;
+  padding: 1px;
+  text-align: center;
+  background-color: hwb(216 72% 3%);
+  border-top-style: double;
+  padding-top: 10px;
+} */

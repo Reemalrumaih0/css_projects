@@ -1,0 +1,154 @@
+
+body {
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #3B355A;
+  background-color: #f9f8ff;
+  margin: 0px
+}
+
+header div {
+  background-color: rgb(171, 153, 214);
+  text-align: center;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+img {
+  padding-top: 18px;
+  width: 120px;
+}
+
+div h1{
+  font-size: 40px;
+  margin: 15px;
+  padding-bottom: 15px;
+  color: white;
+  text-shadow: 1px 1px 1px #ffffff, 0 0 25px #3b355ac7, 0 0 5px #ffffff;
+}
+
+header nav {
+  text-align: center;
+  background-color: #D6D1ED;
+  margin-top: 8px;
+  border-radius: 16px;
+  margin-right: 200px;
+  margin-left: 200px;
+
+ } 
+
+header ul {
+  list-style: none;
+  display: inline-flex; 
+  }
+
+header li {
+  padding-right: 15px;
+  padding-left: 15px;
+  font-size: 20px;
+  }
+
+header a {
+  text-decoration: none;
+  text-align: center;
+  color: #3B355A;
+}
+
+
+li:hover{
+  border-radius: 16px;
+  background-color: #3b355ae8;
+  color: white;
+}
+
+main div{
+  background-color: #f9f8ff;
+  padding-top: 5px;
+  padding-bottom: 1px;
+  padding-right: 50px;
+  padding-left: 50px;
+  /* margin-right: 120px;
+  margin-left: 120px; */
+  border-radius: 8px;
+  /* box-shadow: 0px 10px 5px 1px #c7c7c7 ; */
+}
+
+.s1 , .s2 , .s3 , .s4{
+  padding-bottom: 50px;
+  font-size: 15px;
+  padding-right: 70px;
+}
+
+.s1 h2{
+  border-right: 5px solid #3B355A;
+  padding-right: 5px;
+  margin-top: 70px;
+}
+
+.s2 h2{
+  border-right: 5px solid #3B355A;
+  padding-right: 5px;
+}
+
+.s3 h2{
+  border-right: 5px solid #3B355A;
+  padding-right: 5px;
+}
+
+.s1 p{
+  font-size: 18px;
+}
+
+.s2 p{
+  font-size: 18px;
+}
+
+.s4 {
+  background-color: #f9f8ff;
+  font-size:large;
+  text-align: center;
+  box-shadow: 0px 0px 10px 0px #cdcdce7c ;
+  border-radius: 30px;
+  padding: 10px; 
+  margin-top: 40px; 
+  margin-bottom: 80px;
+}
+
+.s4 h2{
+  border-top: 6px #3B355A;
+  text-align: center;
+  margin-top: 30px;
+}
+
+ .s4 label , input  {
+  font-size: 20px;
+  margin-top: 10px;
+  border-radius: 8px;
+}
+
+.s4 textarea{
+  margin-top: 10px;
+  border-radius: 8px;
+  padding: 50px;
+  padding-right: 200px;
+}
+
+form button{
+  font-size: 20px;
+  border-radius: 15px;
+  padding: 3px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+button:hover {
+  background-color: #AB99D6;
+  color: white;
+}
+
+footer{
+  background-color: rgb(171, 153, 214);
+  text-align: center;
+  padding-top: 1px;
+  padding-bottom: 1px;
+  color: #3B355A;
+}

@@ -1,0 +1,252 @@
+body {
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #3B355A;
+  background-color: #f9f8ff;
+  margin: 0px
+}
+
+header {
+  background-color: rgb(171, 153, 214);
+  text-align: center;
+  padding-top: 5px;
+  padding-bottom: 30px;
+}
+
+main{
+  background-color: #f9f8ff;
+  padding-top: 30px;
+  padding-bottom: 1px;
+  padding-right: 50px;
+  padding-left: 50px;
+  border-radius: 8px;
+}
+
+header nav {
+  text-align: center;
+  padding: 5px;
+  border: 2px solid #1a1147;
+  background-color: #eae6ff;
+  margin-top: 30px;
+  border-radius: 16px;
+  max-width: 150px;
+  /* justify-content: center; */
+  margin-right: 620px;
+  /* margin-right: 700px;
+  margin-left: 700px; */
+
+ } 
+
+ a {
+  text-decoration: none;
+  text-align: center;
+  color: #3B355A;
+  
+}
+
+
+a:hover{
+  border-radius: 16px;
+  background-color: #3b355ae8;
+  color: white;
+  padding: 5px;
+  padding-left: 20px;
+  padding-right: 20px;
+  
+}
+
+.s1 , .s2 , .s3{
+  padding-bottom: 50px;
+  font-size: 15px;
+  padding-right: 70px;
+}
+
+.s1 h2 {
+  font-size: 30px;
+  margin: 15px;
+  color:#3B355A;
+  border-right: 5px solid #3B355A;
+  padding-right: 15px; 
+  margin-top: 30px; 
+}
+
+.s1 p{
+  font-size: 20px;
+}
+
+.s2 h3{
+  font-size: 25px;
+  margin-bottom: 50px;
+}
+
+.s2 div{
+  background-color: #f9f8ff;
+  font-size:large;
+  text-align: center;
+  box-shadow: 0px 0px 10px 0px #cdcdce7c ;
+  border-radius: 30px;
+  padding: 10px; 
+  margin-bottom: 30px;
+  padding-bottom: 30px;
+  margin-left: 60px;
+}
+
+.s3 h3 {
+  font-size: 30px;
+  margin: 15px;
+  color:#3B355A;
+  border-right: 5px solid #3B355A;
+  padding-right: 15px; 
+  margin-top: 30px; 
+}
+
+
+footer{
+  background-color: rgb(171, 153, 214);
+  text-align: center;
+  padding-top: 1px;
+  padding-bottom: 1px;
+  color: #3B355A;
+}
+
+form button{
+  font-size: 20px;
+  border-radius: 15px;
+  padding: 3px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+button:hover {
+  background-color: #AB99D6;
+  color: white;
+}
+
+
+/* header{
+  padding: 30px;
+  text-align: center;
+  background-image: url("https://i.pinimg.com/736x/5e/8b/f5/5e8bf512b54c9de68499e1e7bc53e40e.jpg");
+}
+
+h1{
+color: rgb(5, 61, 110);
+font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+background-color: #f4f4f4;
+padding: 6px;
+font-size: 50px;
+}
+
+a{
+  text-decoration: none;
+  border-radius: 20px;
+  background-color: rgb(52, 65, 109);
+  color: #f4f4f4;
+  padding: 10px;
+  font-family:sans-serif;
+  font-size: 16px;
+}
+
+a:hover{
+  background-color: hwb(216 72% 3%);
+  color: rgb(51, 51, 51);
+  font-family:sans-serif;
+}
+
+.section1 p{
+  background-color: hwb(216 72% 3%);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 17px;
+  text-align: center;
+  padding: 6px;
+  margin-bottom: 50px;
+}
+
+.section1 h2{
+  font-size: 25px;
+  text-align: center;
+  margin-top: 50px;
+
+}
+
+.contact{
+  text-align: center;
+  font-size: 18px;
+  padding: 20px;
+  border-radius: 30px ;
+  box-shadow: 0px 0px 25px 0px rgb(219, 219, 219) ;
+  margin-right: 300px;
+  margin-left: 300px;
+}
+
+
+div{
+  display: flex;
+  justify-content: center;  
+}
+
+
+button{
+  font-size: 15px;
+  border-radius: 7px ;
+  cursor: pointer;
+  background-color: #ffffff;
+  border: 1px #212121 solid;
+  padding: 5px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+button:hover{
+  background-color: rgb(5, 61, 110);
+  color: white;
+}
+
+.contact h3 {
+  font-size: 25px;
+  text-align: center;
+  margin-bottom: 50px;
+
+}
+
+label , input , textarea{
+  font-size: 16px; 
+  margin: 5px;
+  margin-right: 50px;
+  margin-left: 50px;
+
+}
+
+input , textarea{
+   border: 1px solid rgb(193, 193, 193);
+   padding: 5px;
+   border-radius: 7px;
+}
+
+input:focus,textarea:focus {
+ background-color: rgb(239, 246, 255);
+}
+
+
+.info p{
+  text-align: center;
+  margin: 0px;
+  font-size: 13px;
+}
+
+.info h3{
+  font-size: 20px;
+  text-align: center;
+  margin: 5px;
+  margin-top: 40px;
+}
+
+footer{
+  text-align: center;
+  font-size: 15px;
+  padding-top: 1px;
+  padding-bottom: 1px;
+  margin: 25px 0px 7px 0px;
+  background-color: hwb(216 72% 3%);
+} */
+
+
